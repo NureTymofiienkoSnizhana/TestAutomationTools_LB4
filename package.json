@@ -1,0 +1,18 @@
+{
+  "name": "lb4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --format progress-bar --format @cucumber/pretty-formatter --format-options \"{\\\"snippetInterface\\\": \\\"async-await\\\"}\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@cucumber/pretty-formatter": "^3.2.0",
+    "chai": "^6.2.2"
+  }
+}
